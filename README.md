@@ -1,56 +1,55 @@
-## Hi there 👋
-# 👋 Hola, soy Virginia Albarracin
+# 👋 ¡Hola! Soy Virginia Albarracín
 
-### 📊 Analista de Datos | 🧪 QA Manual Testing
-
-Apasionada por los datos y la calidad del software. Me especializo en transformar datos en insights accionables y asegurar que los productos funcionen de manera impecable antes de llegar al usuario final.
-
----
-
-## 🛠️ Stack & Habilidades
-
-**Análisis de Datos**
-- 📈 Excel Avanzado | Power BI | Tableau
-- 🐍 Python (Pandas, NumPy, Matplotlib)
-- 🗄️ SQL (MySQL, PostgreSQL)
-- 📊 ETL | Limpieza y transformación de datos
-
-**QA Manual Testing**
-- ✅ Diseño y ejecución de casos de prueba
-- 🐛 Reporte y seguimiento de bugs (Jira, Trello)
-- 📋 Pruebas funcionales, regresión y smoke testing
-- 📝 Documentación técnica (TestLink, Confluence)
+🎯 Data Analyst con formación en Derecho  
+📊 Apasionada por transformar datos en insights accionables  
+📍 Argentina
 
 ---
 
-## 📌 ¿Qué encontrarás en mis repos?
+## 🚀 Sobre mí
 
-- 📂 Proyectos de análisis de datos con Python y SQL
-- 🧪 Plantillas y casos de prueba QA
-- 📊 Dashboards e informes de datos
-- 🔍 Scripts de consultas y automatización básica
+Soy Data Analyst con un perfil analítico, orientado a resultados y con fuerte enfoque en la calidad y la toma de decisiones basada en datos.
 
----
+Mi formación en Derecho me permite abordar problemas con pensamiento crítico, estructura y precisión, y aplicarlo al análisis de datos.
 
-## 📫 Conectemos
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/virginia-albarracin-83b149163/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
+Me especializo en convertir datos complejos en soluciones claras y estrategias accionables para el negocio.
 
 ---
 
-> *"Los datos no mienten, la calidad no se negocia."* 🚀
-<!--
-**Virgialba/Virgialba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tecnologías & Herramientas
 
-Here are some ideas to get you started:
+💻 **Lenguajes & Bases de Datos**  
+Python · SQL (MySQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 **Visualización & BI**  
+Power BI · Excel
+
+📈 **Análisis y Modelado**  
+Exploratory Data Analysis (EDA) · Limpieza y transformación de datos · Feature Engineering · Desarrollo de KPIs · Análisis de ROI · Modelado Predictivo
+
+---
+
+## 📂 Proyecto Destacado
+
+### 🏀 **NBA Roster Optimization**  
+Modelo predictivo para optimizar la rentabilidad de franquicias NBA mediante:
+
+✔️ Reducción de costos por inactividad  
+✔️ Identificación de talento infravalorado  
+✔️ Maximización del retorno de inversión (ROI)
+
+Incluye análisis exploratorio, segmentación inteligente de datos y modelado predictivo alineado a objetivos de negocio.
+
+🔗 Repositorio: https://github.com/Ravesly/NBA-Roster-Optimization
+
+---
+
+## 📫 Contacto
+
+🔗 LinkedIn: https://www.linkedin.com/in/virginia-albarracin-83b149163/  
+📧 Email: virgi.alba858@gmail.com
+
+---
+
+⭐ Siempre interesada en proyectos donde los datos impulsen decisiones inteligentes y de alto impacto.
+
